@@ -8,26 +8,19 @@ Atuo no desenvolvimento de sistemas e aplicações web escaláveis com foco no e
 
 ### 🛠️ Tech Stack
 
-**Core & Banco de Dados**
-![Oracle APEX](https://shields.io)
-![PL/SQL](https://shields.io)
-![Oracle Database](https://shields.io)
-![REST APIs](https://shields.io)
-
-**Front-end Web**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-
-**Em Estudo & Exploração**
-![Python](https://shields.io)
-![Generative AI](https://shields.io)
+| Área | Tecnologias |
+| :--- | :--- |
+| **Core & Banco de Dados** | `Oracle APEX` • `PL/SQL` • `Oracle Database` • `REST APIs (ORDS)` |
+| **Front-end Web** | `HTML5` • `CSS3` • `JavaScript` |
+| **Em Estudo & Exploração** | `Python` • `Generative AI` • `Prompt Engineering` |
 
 ---
 
 ### 🚀 Projeto em Destaque
 
-#### 🤖 [Smart SAC AI — Triagem Inteligente de Chamados (`oracle-apex-ai-support-triage`)](https://github.com)
+#### 🤖 Smart SAC AI — Triagem Inteligente de Chamados
+> Repositório: **brianfellix/oracle-apex-ai-support-triage** (fixado abaixo 👇)
+
 Sistema corporativo de atendimento ao cliente desenvolvido em **Oracle APEX & PL/SQL** integrado nativamente ao **Google Gemini (`APEX_AI`)**.
 * **Triagem Automática:** Classifica categoria, sentimento do cliente (`POSITIVO`, `NEUTRO`, `IRRITADO`) e nível de urgência a partir de mensagens em texto livre.
 * **Regra de Negócio no Banco:** Trigger PL/SQL calcula automaticamente o prazo de SLA em horas conforme a urgência detectada.
@@ -37,4 +30,5 @@ Sistema corporativo de atendimento ao cliente desenvolvido em **Oracle APEX & PL
 
 ### 📫 Onde me encontrar
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+* **LinkedIn:** `https://linkedin.com`
+* **GitHub:** `https://github.com`
