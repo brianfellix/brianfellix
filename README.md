@@ -30,5 +30,4 @@ Sistema corporativo de atendimento ao cliente desenvolvido em **Oracle APEX & PL
 
 ### 📫 Onde me encontrar
 
-* **LinkedIn:** `https://linkedin.com`
-* **GitHub:** `https://github.com`
+* **LinkedIn:** `https://linkedin.com/in/brianfellix`
